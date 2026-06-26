@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Blumenau Explorer</title>
+
+    <!-- SEO -->
+    <meta name="description" content="Explore os melhores pontos turísticos de Blumenau. Guia moderno e acessível.">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="manifest" href="manifest.json">
+</head>
+
+<body>
+
+    <header>
+        <h1>Blumenau Explorer</h1>
+        <nav>
+            <a href="#">Início</a>
+            <a href="#">Favoritos</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="intro">
+            <h2>Descubra Blumenau</h2>
+            <p>Guia simples, rápido e acessível com os principais pontos turísticos.</p>
+        </section>
+
+        <section class="lista">
+
+            <article class="card">
+                <img src="https://picsum.photos/400/250" alt="Parque Vila Germânica">
+                <div>
+                    <h3>Parque Vila Germânica</h3>
+                    <p>Principal espaço de eventos da cidade, famoso pela Oktoberfest.</p>
+                    <button onclick="favoritar('vila')" aria-label="Favoritar Parque Vila Germânica">⭐
+                        Favoritar</button>
+                </div>
+            </article>
+
+            <article class="card">
+                <img src="https://picsum.photos/401/250" alt="Rua XV de Novembro">
+                <div>
+                    <h3>Rua XV de Novembro</h3>
+                    <p>Centro histórico com arquitetura enxaimel e comércio local.</p>
+                    <button onclick="favoritar('rua')" aria-label="Favoritar Rua XV">⭐ Favoritar</button>
+                </div>
+            </article>
+
+            <article class="card">
+                <img src="https://picsum.photos/402/250" alt="Museu da Família Colonial">
+                <div>
+                    <h3>Museu Colonial</h3>
+                    <p>Preserva a história dos imigrantes alemães.</p>
+                    <button onclick="favoritar('museu')" aria-label="Favoritar Museu">⭐ Favoritar</button>
+                </div>
+            </article>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 Blumenau Explorer</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
